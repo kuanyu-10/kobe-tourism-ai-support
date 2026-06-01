@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="utf-8" />
+    <title>神戸観光AIサポート</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="header">
+            神戸観光AIサポート
+        </div>
+
+        <div id="chat-box" class="chat-box"></div>
+
+        <div class="faq-area">
+            <button onclick="quickQuestion('神戸牛について教えてください')">
+                神戸牛
+            </button>
+
+            <button onclick="quickQuestion('有馬温泉について教えてください')">
+                有馬温泉
+            </button>
+
+            <button onclick="quickQuestion('南京町について教えてください')">
+                南京町
+            </button>
+
+            <button onclick="quickQuestion('ハーバーランドについて教えてください')">
+                ハーバーランド
+            </button>
+
+            <button onclick="quickQuestion('異人館について教えてください')">
+                異人館
+            </button>
+        </div>
+
+        <div class="input-area">
+            <input id="user-input" type="text" placeholder="ご質問をご入力ください">
+            <button id="send-btn">送信</button>
+        </div>
+        <div class="footer">
+            Data Source: 神戸市観光情報
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
